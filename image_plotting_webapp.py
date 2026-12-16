@@ -2,7 +2,7 @@
 """
 Created on Wed Apr  9 10:02:17 2025
 
-@author: IITM
+@author: xxxx
 """
 import pandas as pd
 import matplotlib
@@ -15,7 +15,7 @@ from dotenv import load_dotenv
 #%%
 def plot_image():
     load_dotenv()
-    img_path = r"D:\Benisha\Farhan\Battery_Modeling_Web_Application\Scripts_render_flask\static"
+    img_path = r"*\Battery_Modeling_Web_Application\Scripts_render_flask\static"
     myDBconn = mysql.connector.connect(
             host=os.getenv("DB_HOST", "localhost"),
             user=os.getenv("DB_USER"),
